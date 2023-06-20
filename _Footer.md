@@ -9,14 +9,14 @@ Documentation
 **Sur le poste de l’enseignant**
 
 *  Avoir installer Proxmox -> URL ISO : https://www.proxmox.com/en/downloads/category/iso-images-pve
-*  Avoir le template de debian 
-* Avoir les scripts et dossier ci-dessous 
-* * create_kali.sh
-* * create_pentester.sh
-* * duplicate.sh
-* * Dossier scripts
-
-
+*  Avoir le template de debian dans le stockage de proxmox -> 
+* Télécharger les scripts et le dossier : scripts ci-dessous : 
+  * create_kali.sh
+  * create_pentester.sh
+  * duplicate.sh
+  * Dossier : scripts
+* 
+* Les copier dans la machine proxmox. 
 
 
 
@@ -39,4 +39,8 @@ Lancer le script duplicate.sh afin de cloner les machines récemment créé
 
 
 
+**Sur le poste de le l'étudiant**
+L'élève doit avoir au préalable 
+* SSH installé
+* Navigateur web
 
