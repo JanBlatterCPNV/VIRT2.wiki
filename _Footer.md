@@ -46,3 +46,7 @@ Lancer le script create_pentester.sh
 
 Lancer le script duplicate.sh afin de cloner les machines récemment créé
 
+
+
+# Amélioration à faire
+* Optimiser et rendre le script plus dynamique pour le confort du professeur (variable).
