@@ -18,9 +18,7 @@ Documentation
 * 
 * Les copier dans la machine proxmox. 
 
-
-
-# Mise en place
+### Aide pour la préparation
 Après avoir installé Proxmox, connecter vous sur l'interface web -> http://IP_PROXMOX:8006
 
 Depuis l'interface web de proxmox , cliquer sur le stockage local de Proxmox ensuite sur "CT templates". Cliquer sur "Templates" pour télécharger le template "debian-11-standard_11.6-1_amd64.tar.zst"
