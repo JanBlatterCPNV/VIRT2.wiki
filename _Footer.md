@@ -16,7 +16,8 @@
   * Dossier : scripts
 
 Lien : https://github.com/JanBlatterCPNV/VIRT2.git
-Les copier dans la machine proxmox à la racine. 
+
+Les copier dans la machine proxmox dans /root. 
 
 ### Aide pour la préparation
 Après avoir installé Proxmox, connecter vous sur l'interface web -> http://IP_PROXMOX:8006
