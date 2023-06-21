@@ -48,11 +48,17 @@ Lancer le script create_pentester.sh
 `bash create_pentester.sh`
 
 Lancer le script duplicate.sh afin de cloner les machines récemment créé
-- Create 
-- Start
-- Stop
-- Destroy
+- Create -> Créé une instance de 1 à 3 
+- Start -> Démarre les instances 
+- Stop -> Met en pause les instances
+- Destroy -> détruit les instances
 
+# Instances
+Chaque élève a une instance et une instance représente 1 machine kali et 1 machine pentester
+
+élève 1 : Kali 300 , Pentester 301 
+élève 2 : kali 400 , Pentester 401
+élève 3 : kali 500, pentester 501
 
 
 # Amélioration à faire
