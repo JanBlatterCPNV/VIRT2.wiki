@@ -19,6 +19,12 @@ Lien : https://github.com/JanBlatterCPNV/VIRT2.git
 
 Les copier dans la machine proxmox dans /root. 
 
+**Sur le poste de le l'étudiant**
+
+L'élève doit avoir au préalable 
+* SSH installé
+* Navigateur web
+
 ### Aide pour la préparation
 Après avoir installé Proxmox, connecter vous sur l'interface web -> http://IP_PROXMOX:8006
 
@@ -30,14 +36,6 @@ aller sur /root/scripts/pentenster/setup_pentester.sh
 
 faite un nano et ajouter à la ligne 
 `apt-get install cowsay -y`
-
-
-**Sur le poste de le l'étudiant**
-
-L'élève doit avoir au préalable 
-* SSH installé
-* Navigateur web
-
 
 
 # Realisation
