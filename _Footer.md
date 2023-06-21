@@ -14,6 +14,7 @@
   * create_pentester.sh
   * duplicate.sh
   * Dossier : scripts
+
 Lien : https://github.com/JanBlatterCPNV/VIRT2.git
 Les copier dans la machine proxmox à la racine. 
 
@@ -44,12 +45,14 @@ Lancer le script create_kali.sh
 `bash create_kali.sh`
 
 
-
-
 Lancer le script create_pentester.sh
 `bash create_pentester.sh`
 
 Lancer le script duplicate.sh afin de cloner les machines récemment créé
+- Create 
+- Start
+- Stop
+- Destroy
 
 
 
