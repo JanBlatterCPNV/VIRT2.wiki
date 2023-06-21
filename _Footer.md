@@ -14,7 +14,7 @@
   * create_pentester.sh
   * duplicate.sh
   * Dossier : scripts
-
+Lien : https://github.com/JanBlatterCPNV/VIRT2.git
 Les copier dans la machine proxmox à la racine. 
 
 ### Aide pour la préparation
